@@ -1,5 +1,7 @@
 # Welcome to the Aerial-Media wiki!
 
+Click [here](https://github.com/benjamin-wilkins/Aerial-Media/releases) to download our latest stable release, or download the latest (likely to be unstable) build from the project homepage.
+
 To run the server, make sure python and Flask is installed, navigate to the Aerial-Media folder, and run:
 
 ```shell
